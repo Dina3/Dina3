@@ -1,6 +1,6 @@
 ### Hi, I'm Rudina 👋
 
-**Biomedical princial scientist (PhD, UCL) working on the reproducibility, external validation and calibration of clinical AI models.**
+**Biomedical principal scientist (PhD, UCL) working on the reproducibility, external validation and calibration of clinical AI models.**
 
 Nine years in pharmaceutical R&D and GMP-regulated analytical science (CAR-T cell therapy, bioanalytical assay development and clinical release testing at Autolus Therapeutics, GSK Cell & Gene Therapy and Thermo Fisher), now applying that validation mindset to machine learning in healthcare.
 
