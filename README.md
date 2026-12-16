@@ -10,7 +10,7 @@ Nine years in pharmaceutical R&D and GMP-regulated analytical science (CAR-T cel
 
 #### Methods and tools
 - 📊 **Clinical prediction modelling:** penalised regression, multiple imputation, external validation, calibration and recalibration, decision-curve analysis, seed and resampling stability, TRIPOD+AI reporting
-- 🤖 **Machine learning:** scikit-learn, gradient boosting, SHAP, clustering (K-Means, hierarchical), dimensionality reduction (PCA, t-SNE). NN, Time- series
+- 🤖 **Machine learning:** scikit-learn, gradient boosting, SHAP, clustering (K-Means, hierarchical), dimensionality reduction (PCA, t-SNE). NN, forecasting and Time-series
 - 🐍 **Python:** pandas, NumPy, SciPy, statsmodels, matplotlib, seaborn; Jupyter / Google Colab
 - 🧬 **Laboratory and regulatory science:** CAR-T cell therapy, multi-parameter flow cytometry, ddPCR, bioanalytical method development, GMP / GxP, FDA and MHRA inspections, statistical process control, Lean Six Sigma Green Belt
 
